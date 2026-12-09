@@ -1,5 +1,14 @@
 # stalwart-migrator
 
+> [!IMPORTANT]
+> **stalwart-migrator ends on 7 January 2027.** Until then it gets security
+> fixes, and fixes for anything that breaks on the 0.15.5 → 0.16.27 upgrade.
+> After that the repository is archived.
+>
+> The 0.16 → 1.0 route described in [docs/design-1.0.md](docs/design-1.0.md)
+> won't be built. To leave Stalwart 0.16.27, see
+> [moving to inbuxa](https://docs.ihasmail.org/moving-to-inbuxa/).
+
 [![Latest release](https://img.shields.io/gitea/v/release/coffey-labs/stalwart-migrator?gitea_url=https%3A%2F%2Fgit.coffeylabs.org)](https://git.coffeylabs.org/coffey-labs/stalwart-migrator/releases/latest)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 [![Docs: docs.ihasmail.org](https://img.shields.io/badge/docs-docs.ihasmail.org-0ea5e9)](https://docs.ihasmail.org/install/stalwart-migrator/)
@@ -118,8 +127,8 @@ Stalwart image. Details and field reports: [Status](docs/status.md).
 
 | Upgrade | Status |
 | --- | --- |
-| 0.15.5 → 0.16.27 | Supported. `--target` defaults to 0.16.27, the last 0.16 release |
-| 0.16 → 1.0 | Not yet. The route is designed in [docs/design-1.0.md](docs/design-1.0.md) but not built, so the tool refuses a 1.0 target |
+| 0.15.5 → 0.16.27 | Supported until 7 January 2027. `--target` defaults to 0.16.27, the last 0.16 release |
+| 0.16 → 1.0 | Won't be built. The design stays in [docs/design-1.0.md](docs/design-1.0.md) for reference, and the tool refuses a 1.0 target |
 | Anything else | Not supported |
 
 The 0.15.5 → 0.16 path gets bug and security fixes. If a Stalwart release

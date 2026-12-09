@@ -1,5 +1,8 @@
 # Design: the route to Stalwart 1.0
 
+> **Not going to be built.** stalwart-migrator ends on 7 January 2027. This
+> design is kept for reference.
+
 Status: proposal, 2026-10-26. Nothing here is implemented yet. ARCHITECTURE.md
 stays the record for the 0.15 → 0.16 migration; this document adds the 1.0
 route on top of the same engine.
